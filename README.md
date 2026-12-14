@@ -65,6 +65,16 @@ Results are exported automatically as CSV files for further analysis.
 5. Press Play.
 6. Select Start Training.
 
+## Screenshots
+
+### Start Screen
+![NeuroSprint Start Screen](Assets/Documentation/Screenshots/Screenshot%20Start%20Screen.png)
+
+### Gameplay
+![NeuroSprint Gameplay](Assets/Documentation/Screenshots/Screenshot%20Gameplay.png)
+
+### Results Dashboard
+![NeuroSprint Results](Assets/Documentation/Screenshots/Screenshot%20Results.png)
 ## Project Status
 
 Functional desktop prototype. Designed with potential future expansion toward immersive training environments and optional VR interaction.
